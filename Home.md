@@ -1,14 +1,15 @@
 Welcome to the nosql2h20-patients-mongo wiki!
 
-![use case](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/use_case.jpg)
+![use case](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/UseCase.jpg)
 
-[use case full](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/use_case.jpg)
+[use case full](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/UseCase.jpg)
 
 Сценарий использования «Просмотр статистики»
 
 * Пользователь на главном экране нажимает кнопку «Статистика»
 
-* Открывается окно с двумя столбчатыми диаграммами.
+* Открывается окно с двумя тремя диаграммами, статистика по странам, городам и по дате.
+
 Сценарий использования «Добавить человека»
 
 * Пользователь на главном экране нажимает кнопку «Добавить человека»
