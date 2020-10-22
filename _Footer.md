@@ -1,7 +1,12 @@
 Модель данных
 MONGO
 Одна сущность – заболевший. Каждый заболевший ­– новый документ, идентификатором является номер телефона заболевшего.
+
+
+
 ![](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/mongo.jpg)
+
+
 В каждом документе есть поля Number – string, name – string, DateOfBirth – date, City – string, Country – string, Contacts, Diseases – массивы строк. Dynamics – вложенный документ  В Contacts есть полz string (номера контактировавшего). В Dynamics есть поля Symptom – string (симптом), sDate – date (дата проявления симптома). В Diseases есть поле Disease – string (болезнь).
 Оценка объема
 Пусть строки в среднем используют 25 байт. Дата занимает 8 байт. Contacts имеет k контактов, Dynamics – m симптомов. Diseases – l болезней. Тогда i­-ый документ занимает памяти:
