@@ -1,8 +1,9 @@
 Welcome to the nosql2h20-patients-mongo wiki!
 
+[use case оригинал картинки](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/mockup/use_case.png)
+
 ![use case](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/mockup/use_case.png)
 
-[use case оригинал картинки](https://github.com/moevm/nosql2h20-patients-mongo/blob/master/docs/mockup/use_case.png)
 
 Сценарий использования «Просмотр статистики»
 
